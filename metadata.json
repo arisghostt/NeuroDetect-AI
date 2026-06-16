@@ -1,0 +1,6 @@
+{
+  "name": "NeuroDetect AI",
+  "description": "Application web de détection de pathologies cérébrales par IRM avec classification et Grad-CAM en temps réel dans le navigateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
